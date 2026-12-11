@@ -1,23 +1,17 @@
 # PC Session Tracker
 
-Aplicación de escritorio simple hecha en Python para registrar cuánto tiempo paso realizando distintas actividades en la PC.
+Una aplicación de escritorio para registrar cuánto tiempo paso haciendo distintas actividades en la PC. Es parte de mi reto de 60 días programando.
 
-Este proyecto forma parte de mi reto personal de 60 días programando.
+Seleccionás una actividad, iniciás el cronómetro y cuando terminás se guarda la sesión: actividad, inicio, fin y duración.
 
-## Funciones actuales
+## Uso
 
-- Selección de actividad.
-- Cronómetro en tiempo real.
-- Inicio y finalización de sesiones.
-- Guardado automático de sesiones en JSON.
-- Registro de:
-  - actividad;
-  - hora de inicio;
-  - hora de finalización;
-  - duración.
+Necesitás Python 3 con Tkinter.
 
-## Tecnologías
+```bash
+python main.py
+```
 
-- Python
-- Tkinter
-- JSON
+El historial se guarda en `sessions.json` en la carpeta desde la que ejecutás el programa. No usa una base de datos ni un servicio externo.
+
+<!-- Agregar captura de la aplicación acá. -->
